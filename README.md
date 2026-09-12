@@ -5,9 +5,7 @@
 <!-- ===================================================== -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Suhas810/Suhas810/main/assests/banner.png"
-       alt="Suhas G Banner"
-       width="100%">
+  <img src="https://raw.githubusercontent.com/Suhas810/Suhas810/main/assests/banner.jpeg" alt="Banner" width="100%">
 </p>
 
 <h1 align="center">Hi 👋, I'm Suhas G</h1>
