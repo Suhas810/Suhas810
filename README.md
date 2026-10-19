@@ -70,10 +70,10 @@ Currently, I'm focused on:
 ## 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts" alt="Programming Languages">
+  <img src="https://skillicons.dev/icons?i=cpp,python,c,js,ts" alt="Programming Languages">
 </p>
 
-`Python` · `Java` · `C++` · `C` · `JavaScript` · `TypeScript`
+`C++` · `Python` · `C` · `JavaScript` · `TypeScript`
 
 ---
 
