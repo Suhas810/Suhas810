@@ -13,7 +13,7 @@
 <h1 align="center">Hi 👋, I'm Suhas G</h1>
 
 <p align="center">
-  <strong>Computer Science Engineering Student | Software Development | AI & Data Science</strong>
+  <strong>Computer Science Engineering Student | Software Development</strong>
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@
 
 ## 👨‍💻 About Me
 
-I'm **Suhas G**, a Computer Science Engineering student focused on **software development, artificial intelligence, and data science**.
+I'm **Suhas G**, a Computer Science Engineering student focused on **software development, artificial intelligence.**.
 
 I enjoy building practical applications that solve real-world problems while developing strong fundamentals in software engineering, backend development, databases, and AI/ML.
 
