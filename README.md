@@ -107,7 +107,7 @@ Currently, I'm focused on:
 
 ---
 
-## 🤖 AI & Data Science
+## 🤖 AI & Machine Learning 
 
 `Python` · `Machine Learning` · `Data Analysis` · `Scikit-learn` · `NumPy` · `Pandas` · `Matplotlib` · `LLM Applications` · `AI Agents`
 
