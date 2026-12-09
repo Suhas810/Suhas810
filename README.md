@@ -4,20 +4,14 @@
 
 <!-- ===================================================== -->
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Suhas810/Suhas810/main/assests/banner.png"
-       alt="Suhas G Banner"
-       width="100%">
-</p>
-
 <h1 align="center">Hi 👋, I'm Suhas G</h1>
 
 <p align="center">
-  <strong>Computer Science Engineering Student | Software Development</strong>
+  <strong>Computer Science Engineering Student | Aspiring Infrastructure Engineer</strong>
 </p>
 
 <p align="center">
-  Building practical software applications and exploring intelligent, data-driven solutions.
+  Building practical applications while learning Linux, cloud infrastructure, containers, automation, and reliable systems.
 </p>
 
 <p align="center">
@@ -46,22 +40,24 @@
 
 ## 👨‍💻 About Me
 
-I'm **Suhas G**, a Computer Science Engineering student focused on **software development, artificial intelligence.**.
+I'm **Suhas G**, a Computer Science Engineering student interested in **Infrastructure Engineering, Cloud Infrastructure, and Platform Engineering**.
 
-I enjoy building practical applications that solve real-world problems while developing strong fundamentals in software engineering, backend development, databases, and AI/ML.
+I enjoy building practical applications and am developing strong fundamentals in Linux, systems, containers, infrastructure automation, CI/CD, backend services, databases, and AI/ML. My goal is to understand how applications move reliably from development to deployment and how to design scalable, observable, and maintainable systems.
 
 Currently, I'm focused on:
 
-* Building full-stack software applications
-* Developing AI and data-driven applications
-* Strengthening backend and REST API development
+* Learning Linux and operating-system fundamentals
+* Developing cloud and containerized application deployments
+* Strengthening infrastructure and environment automation
+* Building backend services and REST APIs
+* Understanding networking and system reliability
+* Practicing CI/CD and DevOps workflows
 * Improving Data Structures & Algorithms
-* Learning software architecture and system design
-* Exploring cloud and DevOps technologies
+* Exploring AI agents and local intelligent systems
 * Participating in hackathons and developer communities
 * Learning through hands-on projects and open-source development
 
-> **Goal:** Grow into a strong software engineer capable of building reliable, scalable, and intelligent applications.
+> **Goal:** Build reliable, scalable, and automated infrastructure systems while developing strong foundations in cloud computing, Linux, containers, and platform engineering.
 
 ---
 
@@ -70,10 +66,50 @@ Currently, I'm focused on:
 ## 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,c,js,ts" alt="Programming Languages">
+  <img src="https://skillicons.dev/icons?i=cpp,python,c,js," alt="Programming Languages">
 </p>
 
-`C++` · `Python` · `C` · `JavaScript` · `TypeScript`
+`C++` · `Python` · `C` · `JavaScript` 
+
+---
+
+## 🖥️ Operating Systems & Systems
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linux" alt="Operating Systems">
+</p>
+
+`Linux` · `Operating-system fundamentals` · `Environment configuration` · `Networking fundamentals`
+
+---
+
+## ☁️ Cloud & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,firebase" alt="Cloud and Infrastructure">
+</p>
+
+`AWS` · `Oracle Cloud Infrastructure (OCI)` · `Cloud fundamentals` · `Cloud deployment` · `Firebase Hosting`
+
+---
+
+## 📦 Containers & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,githubactions" alt="Containers and DevOps">
+</p>
+
+`Docker` · `Docker Compose` · `GitHub Actions` · `CI/CD` · `Containerized application deployment` · `Environment and configuration management`
+
+---
+
+## ⚙️ Backend & Services
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flask,node.js" alt="Backend Technologies">
+</p>
+
+`FastAPI` · `Node.js` · `Express.js` · `REST APIs` · `Service architecture`
 
 ---
 
@@ -87,191 +123,170 @@ Currently, I'm focused on:
 
 ---
 
-## ⚙️ Backend Development
+## 🗄️ Databases & Storage
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask" alt="Backend Technologies">
+  <img src="https://skillicons.dev/icons?i=postgres,firebase,supabase" alt="Database Technologies">
 </p>
 
-`Node.js` · `Express.js` · `Flask` · `REST APIs`
+`PostgreSQL` · `Supabase` · `Firebase Firestore` · `ChromaDB`
 
 ---
 
-## 🗄️ Databases
+## 🧰 Tools & Version Control
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,firebase,postgres" alt="Database Technologies">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Development Tools">
 </p>
 
-`MySQL` · `Firebase` · `PostgreSQL`
+`Git` · `GitHub` · `VS Code` · `Postman`
 
 ---
 
-## 🤖 AI & Machine Learning 
+## 🤖 AI & Machine Learning
 
-`Python` · `Machine Learning` · `Data Analysis` · `Scikit-learn` · `NumPy` · `Pandas` · `Matplotlib` · `LLM Applications` · `AI Agents`
-
----
-
-## ☁️ Cloud & DevOps
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux" alt="Cloud and DevOps">
-</p>
-
-`AWS` · `Docker` · `GitHub Actions` · `Linux` · `Kubernetes`
-
----
-
-## 🧰 Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Development Tools">
-</p>
-
-`Git` · `GitHub` · `VS Code` · `Postman` · `Figma`
+`Python` · `Ollama` · `Local LLM inference` · `DeepSeek-R1` · `Embeddings` · `Retrieval-Augmented Generation (RAG)` · `ChromaDB` · `Document intelligence` · `AI agent workflows` · `NVIDIA Nemotron / Nebius inference`
 
 ---
 
 # 🚀 Selected Projects
 
-## 🏥 Smart Hospital System
+## 👨‍🎓 Student Management System (EduPulse)
 
-A full-stack healthcare management application designed to simplify hospital workflows and manage patients, appointments, and hospital resources.
+[View Repository](https://github.com/Suhas810/Student-Database-Managment-System)
 
-### Key Features
-
-* Patient management
-* Appointment management
-* Hospital resource management
-* AI-assisted healthcare features
-* Web-based application architecture
-* Backend API services
-
-### Tech Stack
-
-`React` · `Node.js` · `Express.js` · `PostgreSQL`
-
----
-
-## 🧬 AI Drug Discovery Platform
-
-An AI-focused project exploring the application of machine learning and computational techniques to drug discovery and biomedical data.
-
-### Key Areas
-
-* Machine learning
-* Biomedical data analysis
-* Prediction models
-* Molecular data processing
-* AI-assisted drug discovery workflows
-
-### Tech Stack
-
-`Python` · `Machine Learning` · `RDKit` · `Streamlit`
-
----
-
-## 👨‍🎓 Student Database Management System
-
-A full-stack academic project for managing student information and academic data through a modern web application.
+A centralized Education ERP platform for role-based academic and administrative workflows.
 
 ### Key Features
 
-* Student information management
-* Firebase database integration
-* Google OAuth authentication
-* TypeScript-based frontend
-* RESTful backend services
-* Modern responsive interface
+* Role-based dashboards for students, faculty, and administrators
+* Student and faculty management
+* Attendance and marks management
+* Timetable and academic resources
+* Department and subject management
+* Authentication and access control
+* Real-time notice feed
+* Docker and Docker Compose support
 
 ### Tech Stack
 
-`React` · `TypeScript` · `Vite` · `Node.js` · `Express.js` · `Firebase` · `Google OAuth`
+`React` · `TypeScript` · `Vite` · `Node.js` · `Express.js` · `Prisma` · `Firebase Firestore` · `Docker`
 
 ---
 
-## 🚑 Disaster Management AI
+## 📄 DocuMind AI
 
-An AI-oriented software project exploring technology-driven approaches to disaster management and emergency-response challenges.
+[View Repository](https://github.com/Suhas810/documind-ai)
 
-### Key Areas
+A local-first document intelligence application for uploading documents, extracting text, and asking context-aware questions through a conversational interface.
 
-* AI-powered solutions
-* Disaster management
-* Data-driven decision making
-* Emergency-response concepts
-* Real-world problem solving
+### Key Features
+
+* Document upload and processing
+* PDF, DOCX, text, and OCR-based extraction
+* Local AI-powered document conversations
+* Semantic embeddings and vector search
+* Retrieved source references in responses
+* Persistent document metadata and vector storage
+* Local document and conversation management
 
 ### Tech Stack
 
-`JavaScript` · `AI` · `Web Technologies`
+`React` · `TypeScript` · `Vite` · `Python` · `FastAPI` · `Ollama` · `DeepSeek-R1` · `SQLite` · `ChromaDB` · `Tesseract OCR`
 
 ---
 
-# 🧠 AI & Data Science Program
+## 🤖 Kairo
 
-## 🌏 GCI World 2026 — The University of Tokyo
+[View Repository](https://github.com/Suhas810/kairo)
 
-Participating in **GCI World 2026**, an international AI and data science education program developed by the **Matsuo-Iwasawa Laboratory at The University of Tokyo**.
+An AI software-engineering automation agent that takes development tasks from planning through repository inspection, code generation, testing, bounded debugging, and reporting.
 
-The program provides hands-on learning in data science, Python, machine learning, and practical applications of data. The 2026 curriculum includes NumPy, Pandas, Matplotlib, supervised learning, model evaluation, feature engineering, SQL, unsupervised learning, and time-series analysis.
+### Key Features
 
-### Focus Areas
+* Task planning and repository inspection
+* AI-powered code generation
+* Automated test execution
+* Bounded debugging and repair
+* Execution logging and reporting
+* Isolated sandbox execution
+* Docker-based execution environments
+* Multi-agent orchestration
 
-* Python for Data Science
-* NumPy
-* Pandas
-* Data Cleaning
-* Data Visualization
-* Supervised Learning
-* Model Evaluation
-* Feature Engineering
-* SQL
-* Unsupervised Learning
-* Time-Series Analysis
-* Data Science Competition
-* Practical Business Applications
+### Tech Stack
 
-### Program
-
-**GCI World 2026 — September**
-
-**Organization:** Matsuo-Iwasawa Laboratory, The University of Tokyo
-
-**Domain:** AI & Data Science
+`React` · `TypeScript` · `Python` · `FastAPI` · `Docker` · `Supabase` · `PostgreSQL` · `NVIDIA Nemotron / Nebius` · `GitHub REST API` · `Vitest` · `pytest`
 
 ---
 
-# 🌱 Currently Learning
+## 🌊 Flood Risk Prediction and Alert System
+
+[View Repository](https://github.com/Suhas810/Disaster-Managment-AI)
+
+A flood-risk prediction dashboard that combines weather data, location-based analysis, risk explanations, alerts, and map visualization.
+
+### Key Features
+
+* Flood-risk prediction dashboard
+* Rainfall and water-level risk analysis
+* Single-location and multi-location predictions
+* Risk scores and prediction explanations
+* Alert storage
+* Google Maps visualization
+* OpenWeather data integration
+* Rule-based simulation mode
+
+### Tech Stack
+
+`Python` · `FastAPI` · `React` · `Tailwind CSS` · `SQLite` · `MySQL` · `Google Maps` · `OpenWeather`
+
+---
+
+# 🌱 Open Source Contributions
+
+## Social Winter of Code (SWoC) — Season 7
+
+[Official Website](https://www.swoc.in/)
+
+Preparing to contribute to open-source projects through **Social Winter of Code Season 7**.
+
+Relevant areas of involvement include:
+
+* Exploring open-source projects
+* Understanding existing codebases
+* Collaborating with maintainers and contributors
+* Working on issues and pull requests
+* Improving code quality
+* Learning collaborative development practices
+
+---
+
+# 🌱 Interests
 
 <table>
 <tr>
 
 <td width="50%" valign="top">
 
-### 💻 Software Engineering
+### ☁️ Cloud & Infrastructure
 
-* Data Structures & Algorithms
-* REST API Development
-* Backend Architecture
-* System Design Fundamentals
-* Design Patterns
-* Clean Architecture
-* Scalable Applications
+* Cloud infrastructure
+* AWS and OCI
+* Infrastructure automation
+* Cloud architecture
+* Scalable infrastructure
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🤖 Artificial Intelligence
+### 🖥️ Systems Engineering
 
-* Machine Learning
-* Deep Learning
-* Data Science
-* LLM Applications
-* AI Agents
-* Prompt Engineering
+* Linux systems
+* Operating-system fundamentals
+* Computer networking
+* System reliability
+* Performance and troubleshooting
 
 </td>
 
@@ -281,27 +296,25 @@ The program provides hands-on learning in data science, Python, machine learning
 
 <td width="50%" valign="top">
 
-### ☁️ Cloud & DevOps
+### 🚀 DevOps & Platform Engineering
 
-* AWS
-* Docker
-* Kubernetes
-* GitHub Actions
-* CI/CD
-* Cloud Architecture
+* Docker and containerization
+* CI/CD pipelines
+* Deployment automation
+* Platform engineering
+* Infrastructure as Code
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🌐 Modern Development
+### 🤖 AI & Intelligent Systems
 
-* React
-* TypeScript
-* Node.js
-* API Development
-* Modern Web Architecture
-* Full-Stack Development
+* Local LLM deployment
+* AI agent systems
+* Retrieval-Augmented Generation
+* AI infrastructure
+* Efficient model inference
 
 </td>
 
@@ -352,15 +365,21 @@ Expected Graduation: **2028**
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Suhas810&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Suhas810&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suhas810&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suhas810&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Top languages"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Suhas810&theme=tokyonight&hide_border=true" width="70%"/>
+<img src="https://streak-stats.demolab.com?user=Suhas810&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak"/>
+
+</div>
+
+<div align="center">
+
+<img src="https://ghchart.rshah.org/409ba5/Suhas810" width="70%" alt="Suhas810 GitHub contribution chart"/>
 
 </div>
 
@@ -391,16 +410,16 @@ Expected Graduation: **2028**
 │
 2026
 │
-├── Software Engineering
-├── AI & Data Science
-├── GCI World 2026
-├── Cloud & DevOps
+├── Infrastructure Engineering
+├── Cloud Infrastructure
+├── DevOps & CI/CD
+├── Linux & Systems
 ├── Developer Community Leadership
 └── Open Source
 │
 Future
 │
-└── Software Engineer | AI Engineer
+└── Infrastructure Engineer | Cloud & Platform Engineering
 ```
 
 ---
@@ -412,25 +431,25 @@ Future
 
 <td width="33%" align="center">
 
-### 💻 Software Development
+### ⚙️ Infrastructure & Systems
 
-Building practical applications while improving backend development, APIs, architecture, and problem-solving.
-
-</td>
-
-<td width="33%" align="center">
-
-### 🤖 AI & Data Science
-
-Developing AI-powered applications and strengthening machine learning and data science fundamentals.
+Building foundational Linux, networking, container, deployment, and system reliability skills.
 
 </td>
 
 <td width="33%" align="center">
 
-### ☁️ Cloud Engineering
+### ☁️ Cloud & DevOps
 
-Learning cloud infrastructure, containers, CI/CD, and scalable application deployment.
+Learning cloud infrastructure, CI/CD pipelines, environment automation, and application deployment.
+
+</td>
+
+<td width="33%" align="center">
+
+### 🤖 AI & Intelligent Systems
+
+Exploring local LLM deployment, AI agents, retrieval systems, and efficient model inference.
 
 </td>
 
