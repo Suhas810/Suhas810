@@ -106,7 +106,7 @@ Currently, I'm focused on:
 ## ⚙️ Backend & Services
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flask,node.js" alt="Backend Technologies">
+  <img src="https://skillicons.dev/icons?i=flask,node.js,fastapi" alt="Backend Technologies">
 </p>
 
 `FastAPI` · `Node.js` · `Express.js` · `REST APIs` · `Service architecture`
