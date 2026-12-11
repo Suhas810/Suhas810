@@ -89,7 +89,7 @@ Currently, I'm focused on:
   <img src="https://skillicons.dev/icons?i=aws,firebase" alt="Cloud and Infrastructure">
 </p>
 
-`AWS` · `Oracle Cloud Infrastructure (OCI)` · `Cloud fundamentals` · `Cloud deployment` · `Firebase Hosting`
+`AWS` · `Cloud fundamentals` · `Cloud deployment` · `Firebase Hosting`
 
 ---
 
@@ -106,10 +106,10 @@ Currently, I'm focused on:
 ## ⚙️ Backend & Services
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flask,node.js,fastapi" alt="Backend Technologies">
+  <img src="https://skillicons.dev/icons?i=flask,nodejs,fastapi" alt="Backend Technologies">
 </p>
 
-`FastAPI` · `Node.js` · `Express.js` · `REST APIs` · `Service architecture`
+`Flask` · `Node.js` · `FastAPI` · `Service architecture`
 
 ---
 
@@ -388,39 +388,6 @@ Expected Graduation: **2028**
 ### 💻 Coding • Building • Learning • Contributing
 
 </div>
-
----
-
-# 📈 Development Journey
-
-```text
-2023
-│
-├── Started Programming
-│
-2024
-│
-├── Built Software Applications
-├── Participated in Hackathons
-│
-2025
-│
-├── Started AI Projects
-├── Explored Cloud Technologies
-│
-2026
-│
-├── Infrastructure Engineering
-├── Cloud Infrastructure
-├── DevOps & CI/CD
-├── Linux & Systems
-├── Developer Community Leadership
-└── Open Source
-│
-Future
-│
-└── Infrastructure Engineer | Cloud & Platform Engineering
-```
 
 ---
 
