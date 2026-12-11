@@ -263,63 +263,65 @@ Relevant areas of involvement include:
 
 # 🌱 Interests
 
-<table>
-<tr>
+ <table>  <tr>
 
-<td width="50%" valign="top">
+ <td width="50%" valign="top">
 
-### ☁️ Cloud & Infrastructure
+### ⚙️ Infrastructure Engineering
 
-* Cloud infrastructure
-* AWS and OCI
-* Infrastructure automation
-* Cloud architecture
-* Scalable infrastructure
+- Infrastructure architecture
+- Cloud infrastructure (AWS & OCI)
+- Infrastructure automation
+- Scalable and reliable systems
+- Infrastructure monitoring
+
+ </td>
+
+ <td width="50%" valign="top">
+
+### 🐧 Linux & Systems Engineering
+
+- Linux internals and administration
+- Operating system fundamentals
+- Computer networking
+- Process and memory management
+- System performance and debugging
+
+ </td>
+
+ </tr>
+
+ <tr>
+
+ <td width="50%" valign="top">
+
+### 🚀 CUDA & GPU Programming
+
+- GPU architecture and computing
+- CUDA C/C++ programming
+- Parallel computing
+- GPU memory management
+- Kernel development and optimization
+- High-performance computing (HPC)
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🖥️ Systems Engineering
+### 🤖 Robotics & Embedded Systems
 
-* Linux systems
-* Operating-system fundamentals
-* Computer networking
-* System reliability
-* Performance and troubleshooting
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🚀 DevOps & Platform Engineering
-
-* Docker and containerization
-* CI/CD pipelines
-* Deployment automation
-* Platform engineering
-* Infrastructure as Code
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🤖 AI & Intelligent Systems
-
-* Local LLM deployment
-* AI agent systems
-* Retrieval-Augmented Generation
-* AI infrastructure
-* Efficient model inference
+- Robotics fundamentals
+- Embedded systems programming
+- Microcontrollers and hardware interfacing
+- Robot control systems
+- Sensors and actuators
+- Real-time systems
 
 </td>
 
 </tr>
 </table>
+
 
 ---
 
@@ -393,35 +395,35 @@ Expected Graduation: **2028**
 
 # 🎯 Current Focus
 
-<table>
-<tr>
+<table> <tr>
 
 <td width="33%" align="center">
 
-### ⚙️ Infrastructure & Systems
+### ⚙️ Infrastructure Engineering
 
-Building foundational Linux, networking, container, deployment, and system reliability skills.
+Building strong foundations in Linux, computer systems, networking, containerization, system administration, and infrastructure automation.
 
 </td>
 
 <td width="33%" align="center">
 
-### ☁️ Cloud & DevOps
+### 🚀 CUDA & GPU Programming
 
-Learning cloud infrastructure, CI/CD pipelines, environment automation, and application deployment.
+Exploring GPU architecture, parallel computing, CUDA programming, memory optimization, kernel development, and high-performance computing.
 
 </td>
 
 <td width="33%" align="center">
 
-### 🤖 AI & Intelligent Systems
+### 💻 C++ & STL
 
-Exploring local LLM deployment, AI agents, retrieval systems, and efficient model inference.
+Strengthening C++ programming, mastering STL containers, algorithms, iterators, data structures, and writing efficient, performance-oriented code.
 
 </td>
 
 </tr>
 </table>
+
 
 ---
 
